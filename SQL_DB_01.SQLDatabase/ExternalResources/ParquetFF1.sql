@@ -1,0 +1,8 @@
+CREATE EXTERNAL FILE FORMAT [ParquetFF1]
+    WITH (
+    FORMAT_TYPE = PARQUET
+    );
+
+
+GO
+
